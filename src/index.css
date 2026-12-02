@@ -1,0 +1,343 @@
+:root {
+  font-family: 'Aptos', 'Segoe UI', sans-serif;
+  color: #25332b;
+  background: #e4e8dd;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #e4e8dd;
+  background-image: radial-gradient(rgba(31, 48, 38, 0.11) 0.7px, transparent 0.7px);
+  background-size: 13px 13px;
+}
+
+#root,
+.guild-app {
+  min-height: 100vh;
+}
+
+.guild-nav {
+  position: relative;
+  z-index: 2;
+  min-height: 82px;
+  padding: 0;
+  border-bottom: 1px solid #9a7c43;
+  background: #172a23;
+  box-shadow: 0 5px 18px rgba(18, 31, 25, 0.2);
+}
+
+.guild-nav::after {
+  position: absolute;
+  right: 0;
+  bottom: 3px;
+  left: 0;
+  height: 1px;
+  background: rgba(226, 190, 112, 0.24);
+  content: '';
+}
+
+.guild-nav-inner {
+  max-width: 1160px;
+  min-height: 82px;
+}
+
+.guild-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #f0dfb8;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  font-size: 24px;
+  line-height: 1.15;
+}
+
+.guild-brand:hover,
+.guild-brand:focus {
+  color: #fff1ce;
+}
+
+.guild-sigil {
+  position: relative;
+  display: inline-block;
+  width: 34px;
+  height: 38px;
+  border: 1px solid #d0ad66;
+  clip-path: polygon(50% 0, 95% 17%, 87% 72%, 50% 100%, 13% 72%, 5% 17%);
+}
+
+.guild-sigil::before,
+.guild-sigil::after {
+  position: absolute;
+  background: #d0ad66;
+  content: '';
+}
+
+.guild-sigil::before {
+  top: 8px;
+  left: 16px;
+  width: 1px;
+  height: 21px;
+}
+
+.guild-sigil::after {
+  top: 15px;
+  left: 10px;
+  width: 13px;
+  height: 1px;
+}
+
+.guild-links {
+  gap: 10px;
+}
+
+.guild-links .nav-link {
+  padding: 12px 15px;
+  border: 1px solid transparent;
+  color: #d2d7cd;
+  font-size: 14px;
+  transition: color 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.guild-links .nav-link:hover,
+.guild-links .nav-link:focus {
+  border-color: rgba(208, 173, 102, 0.45);
+  background: rgba(208, 173, 102, 0.08);
+  color: #f0dfb8;
+}
+
+.guild-nav .navbar-toggler {
+  border-color: #887348;
+}
+
+.guild-nav .navbar-toggler-icon {
+  filter: sepia(0.7) brightness(1.3);
+}
+
+.guild-main {
+  width: min(1160px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 54px 0 76px;
+}
+
+.guild-main > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+.guild-main > div > h2 {
+  grid-column: 1 / -1;
+  margin: 0 0 2px;
+  padding: 0 0 23px;
+  border-bottom: 1px solid rgba(57, 75, 61, 0.28);
+  color: #203229;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.guild-main > div > div {
+  min-width: 0;
+}
+
+.guild-main .card {
+  width: 100% !important;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #a68b57;
+  border-radius: 3px;
+  background: #f3f0e4;
+  box-shadow: 0 8px 18px rgba(30, 43, 34, 0.12);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.guild-main .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 13px 24px rgba(30, 43, 34, 0.2);
+}
+
+.guild-main .card-img-top {
+  width: 100%;
+  height: 230px;
+  border-bottom: 3px solid #9f332b;
+  object-fit: cover;
+  background: #c8c9bc;
+}
+
+.guild-main .card-body {
+  padding: 19px 20px 20px;
+}
+
+.guild-main .card-title {
+  margin-bottom: 11px;
+  color: #26382c;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.guild-main .card-text {
+  min-height: 74px;
+  color: #4a574d;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.guild-main .btn-danger {
+  margin: 0 20px 20px;
+  padding: 9px 14px;
+  border: 1px solid #792b27;
+  border-radius: 2px;
+  background: #9f332b;
+  color: #fff5e3;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.guild-main .btn-danger:hover,
+.guild-main .btn-danger:focus-visible {
+  transform: translateY(-1px);
+  border-color: #5e201d;
+  background: #7e2924;
+}
+
+.guild-main > div:has(> form) {
+  display: block;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 36px 42px 42px;
+  border: 1px solid #a68b57;
+  background: #f3f0e4;
+  box-shadow: 0 12px 28px rgba(30, 43, 34, 0.16);
+}
+
+.guild-main > div:has(> form) > h2 {
+  margin: 0 0 28px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #c9bd9d;
+  color: #26382c;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Georgia, serif;
+  font-size: 34px;
+  font-weight: 600;
+}
+
+.guild-main .form-group {
+  margin-bottom: 19px;
+}
+
+.guild-main .form-group label {
+  display: block;
+  margin-bottom: 7px;
+  color: #36453a;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.guild-main .form-control {
+  min-height: 46px;
+  border: 1px solid #a6a18c;
+  border-radius: 2px;
+  background: #fbfaf4;
+  color: #24352b;
+  box-shadow: none;
+}
+
+.guild-main .form-control:focus {
+  border-color: #9a7c43;
+  box-shadow: 0 0 0 3px rgba(154, 124, 67, 0.16);
+}
+
+.guild-main input[type='submit'] {
+  min-height: 46px;
+  padding: 0 22px;
+  border: 1px solid #7d632f;
+  border-radius: 2px;
+  background: #284537;
+  color: #f4e7c7;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+
+.guild-main input[type='submit']:hover,
+.guild-main input[type='submit']:focus-visible {
+  background: #1c3529;
+}
+
+@media (max-width: 767px) {
+  .guild-nav-inner {
+    min-height: 72px;
+  }
+
+  .guild-nav {
+    min-height: 72px;
+  }
+
+  .guild-brand {
+    font-size: 21px;
+  }
+
+  .guild-links {
+    gap: 0;
+    padding: 8px 0 12px;
+  }
+
+  .guild-links .nav-link {
+    padding: 10px 4px;
+  }
+
+  .guild-main {
+    width: min(100% - 32px, 560px);
+    padding: 34px 0 52px;
+  }
+
+  .guild-main > div {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .guild-main > div > h2 {
+    padding-bottom: 17px;
+    font-size: 31px;
+  }
+
+  .guild-main .card-img-top {
+    height: 250px;
+  }
+
+  .guild-main > div:has(> form) {
+    padding: 26px 21px 28px;
+  }
+
+  .guild-main > div:has(> form) > h2 {
+    font-size: 29px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
