@@ -1,4 +1,4 @@
-// These Allow for this file to use code from other files and from react bootstrap
+
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Container from 'react-bootstrap/Container';
 import Nav from 'react-bootstrap/Nav';
