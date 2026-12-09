@@ -1,9 +1,9 @@
-// This function imports cards
+
 import Card from 'react-bootstrap/Card';
 import axios from "axios";
 import Button from 'react-bootstrap/Button';
 
-// This component displays a bounty and lets the user delete it.
+
 export default function BountyItem(props){
 const handleDelete = (e) => {
         e.preventDefault();
