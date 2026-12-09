@@ -17,7 +17,7 @@ const handleDelete = (e) => {
     };
     return(
     <div>
-     {/* Each one displays a different object uses a card to display them*/}
+
 
          <Card style={{ width: '18rem' }}>
                 <Card.Img variant="top" src={props.bounty.image} />
