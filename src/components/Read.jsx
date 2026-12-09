@@ -16,7 +16,7 @@ function Read() {
                 console.error("Error reloading data:", error);
             });
     };
-    // This useEffect hook fetches bounty data when the component mounts
+
     useEffect(() => {
         Reload();
     }, []);
