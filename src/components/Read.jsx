@@ -1,5 +1,4 @@
-// src/components/Read.jsx
-// This component fetches bounty data from the backend and displays it using the Bounties component
+
 import axios from "axios";
 import { useState, useEffect } from "react";
 import Bounties from "./Bounties";
